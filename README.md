@@ -1,6 +1,6 @@
 # ❌🧬 X-Men - Semana do Zero ao Programador Contratado
 
-Projeto desenvolvido para praticar HTML, CSS e JavaScript, inspirado nos personagens dos X-Men. O objetivo é criar uma interface interativa e responsiva para seleção de personagens, exibindo informações e imagens de cada um.
+Projeto desenvolvido para praticar HTML, CSS e JavaScript, inspirado nos personagens dos X-Men. O objetivo é criar uma interface interativa e responsiva para seleção de personagens, exibindo informações e imagens.
 
 ## 📂 Estrutura do Projeto
 
@@ -59,7 +59,7 @@ xmen/
 
 - As imagens dos personagens X-Men utilizadas neste projeto são de propriedade da Marvel Comics e foram utilizadas apenas para fins educacionais e sem fins lucrativos. Se você for o detentor dos direitos e desejar a remoção, entre em contato.
   - Direitos autorais: © Marvel Comics
-  - Fonte das imagens: [Site oficial da Marvel](https://www.marvel.com/)
+  - [Site oficial da Marvel](https://www.marvel.com/)
 - Projeto educacional para DevQuest Starter
 
 ## 👨‍💻 Autor
